@@ -1,0 +1,21 @@
+# Compiled objects
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+
+# Build artifacts
+build/
+dist/
+*.log
+
+# Editor/IDE
+.vscode/
+*.code-workspace
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
